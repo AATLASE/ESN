@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aatlase · Sites web, automatisations et visibilité Google</title>
+  <meta name="description" content="Aatlase conçoit des sites web rapides, des automatisations utiles et améliore votre visibilité sur Google Maps. Deux ingénieurs, un interlocuteur direct, partout en France.">
+  <meta name="theme-color" content="#f8f9fa">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aatlase · Mettez votre entreprise sur la carte">
+  <meta property="og:description" content="Sites web, automatisations et visibilité Google pour commerces, PME et professions libérales.">
+  <meta property="og:locale" content="fr_FR">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=Young+Serif&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Aatlase",
+    "description": "Création de sites web, automatisation de processus et visibilité en ligne (Google Maps, SEO local).",
+    "areaServed": { "@type": "Country", "name": "France" },
+    "founder": [
+      { "@type": "Person", "name": "Joffray" },
+      { "@type": "Person", "name": "Samuel" }
+    ],
+    "knowsAbout": ["Création de sites web", "Automatisation", "Google Business Profile", "SEO local", "Référencement naturel"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <!-- ============ Navigation ============ -->
+  <header class="nav" data-nav>
+    <div class="nav__inner">
+      <a class="brand" href="#top" aria-label="Aatlase, retour en haut de page">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+          <circle cx="16" cy="16" r="7.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+          <ellipse cx="16" cy="16" rx="14" ry="5" fill="none" stroke="currentColor" stroke-width="1.1" transform="rotate(-22 16 16)" opacity=".55"/>
+          <circle cx="28.4" cy="10.6" r="1.9" class="brand__sat"/>
+        </svg>
+        <span class="brand__word">Aatlase</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Navigation principale">
+        <a href="#realisations">Réalisations</a>
+        <a href="#workflows">Workflows</a>
+        <a href="#visibilite">Visibilité</a>
+        <a href="#equipe">Équipe</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a class="btn btn--primary btn--sm" href="#devis" data-halo><span>Demander un devis</span></a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-nav-toggle>
+          <span class="sr-only">Ouvrir le menu</span>
+          <span class="nav__toggle-bar"></span>
+          <span class="nav__toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="nav__mobile" id="mobile-menu" hidden data-mobile-menu>
+      <a href="#realisations">Réalisations</a>
+      <a href="#workflows">Workflows</a>
+      <a href="#visibilite">Visibilité</a>
+      <a href="#equipe">Équipe</a>
+      <a href="#faq">Questions</a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ Hero ============ -->
+    <section class="hero" id="top" data-hero>
+      <div class="hero__grid" aria-hidden="true"></div>
+      <div class="hero__spot" aria-hidden="true"></div>
+
+      <div class="hero__planet" aria-hidden="true">
+        <canvas class="planet" data-planet></canvas>
+        <div class="hud">
+          <span class="hud__item hud__item--tl">LAT 46.2276 N</span>
+          <span class="hud__item hud__item--tr">LON 002.2137 E</span>
+          <span class="hud__item hud__item--bl"><span>ROT <span data-hud-rot>000.0</span>°</span></span>
+          <span class="hud__item hud__item--br"><i class="hud__dot"></i><span data-hud-state>Suivi du curseur</span></span>
+        </div>
+      </div>
+
+      <div class="hero__content container">
+        <p class="eyebrow reveal" style="--d:0">ESN · Sites web · Automatisations · Visibilité Google</p>
+        <h1 class="hero__title reveal" style="--d:1">Mettez votre entreprise sur la&nbsp;carte.</h1>
+        <p class="hero__lede reveal" style="--d:2">
+          Nous concevons des sites qui se chargent vite, des automatisations qui vous rendent des heures, et une présence Google qui fait sonner le téléphone. Deux ingénieurs, un interlocuteur direct, partout en France.
+        </p>
+        <div class="hero__ctas reveal" style="--d:3">
+          <a class="btn btn--primary" href="#devis" data-halo><span>Demander un devis</span><svg class="btn__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="btn btn--ghost" href="#realisations" data-halo><span>Voir les réalisations</span></a>
+        </div>
+      </div>
+
+      <p class="hero__hint" aria-hidden="true">Restez immobile, la planète reprend son orbite.</p>
+    </section>
+
+    <!-- ============ Disciplines ============ -->
+    <section class="section disciplines" aria-labelledby="disc-title">
+      <div class="container">
+        <header class="section__head">
+          <p class="label reveal"><span class="label__num">00</span>Ce que nous faisons</p>
+          <h2 class="section__title reveal" id="disc-title">Trois disciplines, un seul interlocuteur.</h2>
+        </header>
+
+        <ol class="index">
+          <li class="index__row reveal">
+            <a href="#realisations" class="index__link">
+              <span class="index__num">01</span>
+              <span class="index__title">Sites web</span>
+              <span class="index__text">Sites vitrines et sites métier, sobres et rapides, pensés d'abord pour le mobile et pour convertir un visiteur en client.</span>
+              <span class="index__tags">Vitrine · Réservation · Click &amp; collect · Maintenance</span>
+              <span class="index__arrow" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </a>
+          </li>
+          <li class="index__row reveal">
+            <a href="#workflows" class="index__link">
+              <span class="index__num">02</span>
+              <span class="index__title">Workflows</span>
+              <span class="index__text">Des automatisations qui suppriment les tâches répétitives : relances de devis, collecte d'avis, prise de rendez-vous, suivi des prospects.</span>
+              <span class="index__tags">n8n · CRM · Agenda · SMS &amp; email</span>
+              <span class="index__arrow" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </a>
+          </li>
+          <li class="index__row reveal">
+            <a href="#visibilite" class="index__link">
+              <span class="index__num">03</span>
+              <span class="index__title">Visibilité</span>
+              <span class="index__text">Google Maps, SEO local et référencement naturel : être trouvé au moment précis où quelqu'un cherche ce que vous faites.</span>
+              <span class="index__tags">Google Business Profile · Avis · SEO local · Données structurées</span>
+              <span class="index__arrow" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </a>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ Réalisations ============ -->
+    <section class="section work" id="realisations" aria-labelledby="work-title">
+      <div class="container">
+        <header class="section__head section__head--split">
+          <div>
+            <p class="label reveal"><span class="label__num">01</span>Réalisations</p>
+            <h2 class="section__title reveal" id="work-title">Trois secteurs, trois sites, la même exigence.</h2>
+          </div>
+          <p class="section__aside reveal">
+            Ces projets sont des <strong>concepts conçus par nous</strong> pour montrer notre travail, pas des clients réels. Chacun répond à un besoin concret que nous rencontrons souvent.
+          </p>
+        </header>
+
+        <div class="work__layout">
+          <div class="work__list" role="tablist" aria-label="Projets-concepts" data-tabs="work">
+            <button class="work__tab" role="tab" id="tab-ferrand" aria-controls="panel-ferrand" aria-selected="true" data-tab="ferrand">
+              <span class="work__tab-num">A</span>
+              <span class="work__tab-body">
+                <span class="work__tab-name">Maison Ferrand</span>
+                <span class="work__tab-meta">Boulangerie · Click &amp; collect</span>
+              </span>
+            </button>
+            <button class="work__tab" role="tab" id="tab-lemoine" aria-controls="panel-lemoine" aria-selected="false" tabindex="-1" data-tab="lemoine">
+              <span class="work__tab-num">B</span>
+              <span class="work__tab-body">
+                <span class="work__tab-name">Lemoine Avocats</span>
+                <span class="work__tab-meta">Cabinet · Rendez-vous en ligne</span>
+              </span>
+            </button>
+            <button class="work__tab" role="tab" id="tab-norvia" aria-controls="panel-norvia" aria-selected="false" tabindex="-1" data-tab="norvia">
+              <span class="work__tab-num">C</span>
+              <span class="work__tab-body">
+                <span class="work__tab-name">Norvia</span>
+                <span class="work__tab-meta">PME logistique · Devis guidé</span>
+              </span>
+            </button>
+
+            <div class="work__notes" aria-live="polite">
+              <div class="work__note" data-note="ferrand">
+                <p class="work__note-title">Ce que montre la démo</p>
+                <ul>
+                  <li>Commande en ligne avec créneau de retrait</li>
+                  <li>Horaires et statut « ouvert » synchronisés avec Google</li>
+                  <li>Page lisible en moins d'une seconde sur mobile</li>
+                </ul>
+              </div>
+              <div class="work__note" data-note="lemoine" hidden>
+                <p class="work__note-title">Ce que montre la démo</p>
+                <ul>
+                  <li>Réservation de consultation sans échange d'emails</li>
+                  <li>Ton sobre, hiérarchie claire, confiance immédiate</li>
+                  <li>Rappels automatiques la veille du rendez-vous</li>
+                </ul>
+              </div>
+              <div class="work__note" data-note="norvia" hidden>
+                <p class="work__note-title">Ce que montre la démo</p>
+                <ul>
+                  <li>Devis en trois étapes au lieu d'un formulaire de quinze champs</li>
+                  <li>Demande transmise directement au CRM</li>
+                  <li>Pages locales par zone desservie pour le SEO</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="browser reveal">
+            <div class="browser__bar">
+              <span class="browser__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="browser__url" data-browser-url>demo.aatlase.fr/ferrand</span>
+              <span class="browser__tag">Projet-concept</span>
+            </div>
+            <div class="browser__view">
+
+              <!-- Demo A : Maison Ferrand -->
+              <div class="demo demo--ferrand" role="tabpanel" id="panel-ferrand" aria-labelledby="tab-ferrand" data-panel="ferrand">
+                <div class="df__nav">
+                  <span class="df__logo">Maison Ferrand</span>
+                  <span class="df__links"><span>Pains</span><span>Pâtisseries</span><span>Le fournil</span></span>
+                  <span class="df__btn">Commander</span>
+                </div>
+                <div class="df__hero">
+                  <div class="df__copy">
+                    <p class="df__kicker">Boulangerie de quartier depuis 1987</p>
+                    <p class="df__title">Le pain du quartier, cuit deux fois par jour.</p>
+                    <p class="df__text">Commandez avant 15 h, récupérez à 17 h. Votre baguette vous attend, encore tiède.</p>
+                    <div class="df__actions">
+                      <span class="df__btn df__btn--lg">Réserver pour 17 h</span>
+                      <span class="df__open"><i></i>Ouvert · ferme à 19 h 30</span>
+                    </div>
+                  </div>
+                  <div class="df__photo">
+                    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=75" alt="Miches de pain au levain fraîchement sorties du four, croûte dorée et farinée" loading="lazy" decoding="async" data-fallback>
+                  </div>
+                </div>
+                <div class="df__strip">
+                  <span><b>Tradition</b> 1,30 €</span>
+                  <span><b>Seigle-noix</b> 4,20 €</span>
+                  <span><b>Croissant</b> 1,20 €</span>
+                  <span class="df__rating">4,9 ★ · avis Google (démo)</span>
+                </div>
+              </div>
+
+              <!-- Demo B : Lemoine Avocats -->
+              <div class="demo demo--lemoine" role="tabpanel" id="panel-lemoine" aria-labelledby="tab-lemoine" data-panel="lemoine" hidden>
+                <div class="dl__nav">
+                  <span class="dl__logo">LEMOINE <em>Avocats</em></span>
+                  <span class="dl__links"><span>Expertises</span><span>Honoraires</span><span>Cabinet</span></span>
+                </div>
+                <div class="dl__body">
+                  <div class="dl__copy">
+                    <p class="dl__kicker">Droit du travail · Droit des affaires</p>
+                    <p class="dl__title">Un conseil clair, avant que le litige ne commence.</p>
+                    <p class="dl__text">Première consultation de 45 minutes, au cabinet ou en visio. Honoraires annoncés avant le rendez-vous.</p>
+                  </div>
+                  <div class="dl__booking">
+                    <p class="dl__booking-title">Prendre rendez-vous</p>
+                    <div class="dl__days">
+                      <span>Lun<b>14</b></span><span class="is-on">Mar<b>15</b></span><span>Mer<b>16</b></span><span>Jeu<b>17</b></span>
+                    </div>
+                    <div class="dl__slots">
+                      <span>09:00</span><span class="is-on">10:30</span><span>14:00</span><span class="is-off">15:30</span><span>17:00</span><span>18:15</span>
+                    </div>
+                    <span class="dl__confirm">Confirmer mardi 15 · 10:30</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Demo C : Norvia -->
+              <div class="demo demo--norvia" role="tabpanel" id="panel-norvia" aria-labelledby="tab-norvia" data-panel="norvia" hidden>
+                <div class="dn__nav">
+                  <span class="dn__logo">NORVIA</span>
+                  <span class="dn__links"><span>Entreposage</span><span>Transport</span><span>Zones</span></span>
+                  <span class="dn__phone">04 00 00 00 00</span>
+                </div>
+                <div class="dn__body">
+                  <div class="dn__copy">
+                    <p class="dn__title">Stockage et transport régional. Votre devis en deux minutes.</p>
+                    <div class="dn__photo">
+                      <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=75" alt="Allée d'entrepôt avec rayonnages hauts chargés de palettes" loading="lazy" decoding="async" data-fallback>
+                    </div>
+                  </div>
+                  <div class="dn__form">
+                    <div class="dn__steps"><span class="is-done">1 Besoin</span><span class="is-on">2 Volume</span><span>3 Contact</span></div>
+                    <p class="dn__q">Combien de palettes à stocker&nbsp;?</p>
+                    <div class="dn__range"><i style="--v:.42"></i></div>
+                    <div class="dn__range-val"><b>42</b> palettes · 3 mois</div>
+                    <div class="dn__chips"><span class="is-on">Température ambiante</span><span>Sous douane</span><span>Préparation</span></div>
+                    <span class="dn__next">Continuer</span>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Workflows ============ -->
+    <section class="section flows" id="workflows" aria-labelledby="flows-title" data-flows>
+      <div class="container">
+        <header class="section__head section__head--split">
+          <div>
+            <p class="label label--inv reveal"><span class="label__num">02</span>Workflows</p>
+            <h2 class="section__title reveal" id="flows-title">Le travail répétitif se fait sans vous.</h2>
+          </div>
+          <p class="section__aside reveal">
+            Nous relions vos outils existants (agenda, caisse, emails, CRM) pour que les tâches de suivi se déclenchent seules. Voici quatre parcours que nous installons souvent.
+          </p>
+        </header>
+
+        <div class="flows__tabs" role="tablist" aria-label="Exemples de workflows" data-tabs="flows">
+          <button class="chip" role="tab" aria-selected="true" data-flow="avis" id="ftab-avis" aria-controls="flow-stage">Collecte d'avis Google</button>
+          <button class="chip" role="tab" aria-selected="false" tabindex="-1" data-flow="devis" id="ftab-devis" aria-controls="flow-stage">Relance de devis</button>
+          <button class="chip" role="tab" aria-selected="false" tabindex="-1" data-flow="rdv" id="ftab-rdv" aria-controls="flow-stage">Prise de rendez-vous</button>
+          <button class="chip" role="tab" aria-selected="false" tabindex="-1" data-flow="leads" id="ftab-leads" aria-controls="flow-stage">Prospects vers CRM</button>
+        </div>
+
+        <div class="flow" id="flow-stage" role="tabpanel" aria-labelledby="ftab-avis" data-flow-stage>
+          <div class="flow__body" data-flow-body>
+            <div class="flow__rail" aria-hidden="true" data-flow-rail><i class="flow__fill" data-flow-fill></i><i class="flow__pulse" data-flow-pulse></i></div>
+            <ol class="flow__track" data-flow-track></ol>
+          </div>
+          <div class="flow__foot">
+            <p class="flow__result"><span class="flow__result-label">Résultat</span><span data-flow-result></span></p>
+            <p class="flow__tools" data-flow-tools></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Visibilité ============ -->
+    <section class="section vis" id="visibilite" aria-labelledby="vis-title">
+      <div class="container">
+        <header class="section__head section__head--split">
+          <div>
+            <p class="label reveal"><span class="label__num">03</span>Visibilité en ligne</p>
+            <h2 class="section__title reveal" id="vis-title">Être le premier nom qui apparaît sur la carte.</h2>
+          </div>
+          <p class="section__aside reveal">
+            Quand quelqu'un tape « plombier près de moi », Google affiche trois entreprises. Les autres n'existent presque plus. Notre travail consiste à vous faire entrer dans ces trois.
+          </p>
+        </header>
+
+        <div class="map-demo reveal" data-map data-state="before">
+          <div class="map-demo__canvas">
+            <svg class="map" viewBox="0 0 640 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <rect width="640" height="440" class="map__ground"/>
+              <path class="map__park" d="M418 286c38-14 92-8 120 18 22 20 18 56-8 74-36 24-104 22-136-4-26-22-14-74 24-88z"/>
+              <path class="map__water" d="M-10 92c70 18 120 6 180 34s104 74 176 76 132-40 190-30 90 34 120 40v26c-34-6-70-34-122-42s-118 36-190 32-120-48-180-76S50 112-10 118z"/>
+              <g class="map__roads">
+                <path d="M0 300h640M0 360h640M0 40h640M80 0v440M200 0v440M330 0v440M470 0v440M580 0v440"/>
+              </g>
+              <g class="map__roads map__roads--major">
+                <path d="M0 230c120-6 230 10 330 0s210-24 310-10M260 0c10 120 40 220 70 440"/>
+              </g>
+              <g class="map__blocks">
+                <rect x="92" y="248" width="96" height="40" rx="4"/><rect x="92" y="312" width="96" height="36" rx="4"/>
+                <rect x="212" y="312" width="104" height="36" rx="4"/><rect x="212" y="372" width="104" height="60" rx="4"/>
+                <rect x="342" y="248" width="116" height="40" rx="4"/><rect x="92" y="372" width="96" height="60" rx="4"/>
+                <rect x="482" y="16" width="86" height="60" rx="4"/><rect x="342" y="16" width="116" height="16" rx="4"/>
+                <rect x="10" y="248" width="60" height="40" rx="4"/><rect x="10" y="312" width="60" height="36" rx="4"/>
+                <rect x="590" y="248" width="44" height="40" rx="4"/><rect x="92" y="10" width="96" height="22" rx="4"/>
+              </g>
+            </svg>
+
+            <!-- Pins -->
+            <span class="pin pin--c" style="--x:22%;--y:66%" data-pin="a"><i></i></span>
+            <span class="pin pin--c" style="--x:61%;--y:58%" data-pin="b"><i></i></span>
+            <span class="pin pin--c" style="--x:44%;--y:83%" data-pin="c"><i></i></span>
+            <span class="pin pin--c pin--far" style="--x:85%;--y:14%"><i></i></span>
+            <span class="pin pin--c pin--far" style="--x:8%;--y:20%"><i></i></span>
+            <span class="pin pin--you" style="--x:40%;--y:62%" data-pin="you"><i></i><b>Vous</b></span>
+
+            <span class="map-demo__caption">Illustration · noms et positions fictifs</span>
+          </div>
+
+          <div class="map-demo__panel">
+            <div class="serp">
+              <div class="serp__search">
+                <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10.5 10.5 3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                <span>plombier près de moi</span>
+              </div>
+              <ol class="serp__list" data-serp>
+                <li class="serp__item" data-id="you">
+                  <span class="serp__rank" data-rank></span>
+                  <span class="serp__name">Votre entreprise</span>
+                  <span class="serp__meta" data-you-meta></span>
+                </li>
+                <li class="serp__item" data-id="a">
+                  <span class="serp__rank" data-rank></span>
+                  <span class="serp__name">Plomberie du Centre</span>
+                  <span class="serp__meta">4,6 ★ (212) · 0,8 km</span>
+                </li>
+                <li class="serp__item" data-id="b">
+                  <span class="serp__rank" data-rank></span>
+                  <span class="serp__name">Dépannage Rapide 24</span>
+                  <span class="serp__meta">4,3 ★ (98) · 1,4 km</span>
+                </li>
+                <li class="serp__item" data-id="c">
+                  <span class="serp__rank" data-rank></span>
+                  <span class="serp__name">Martin &amp; Fils</span>
+                  <span class="serp__meta">4,8 ★ (61) · 2,1 km</span>
+                </li>
+              </ol>
+            </div>
+
+            <div class="seg" role="group" aria-label="Comparer avant et après optimisation">
+              <button type="button" class="seg__btn" aria-pressed="true" data-map-state="before">Avant</button>
+              <button type="button" class="seg__btn" aria-pressed="false" data-map-state="after">Après optimisation</button>
+              <span class="seg__thumb" aria-hidden="true"></span>
+            </div>
+            <p class="map-demo__status" aria-live="polite" data-map-status>Fiche incomplète, peu d'avis : vous êtes 7e, hors des trois premiers résultats.</p>
+          </div>
+        </div>
+
+        <div class="levers">
+          <h3 class="levers__title reveal">Les leviers que nous actionnons</h3>
+          <ol class="levers__list">
+            <li class="reveal"><span>01</span>Fiche Google Business complète, vérifiée et suivie chaque mois</li>
+            <li class="reveal"><span>02</span>Catégories, services et zone d'intervention précisément renseignés</li>
+            <li class="reveal"><span>03</span>Photos réelles publiées régulièrement</li>
+            <li class="reveal"><span>04</span>Avis collectés en continu, réponse à chacun d'eux</li>
+            <li class="reveal"><span>05</span>Nom, adresse et téléphone identiques sur tous les annuaires</li>
+            <li class="reveal"><span>06</span>Pages locales sur votre site, par ville ou quartier desservi</li>
+            <li class="reveal"><span>07</span>Données structurées pour que Google comprenne votre activité</li>
+            <li class="reveal"><span>08</span>Un site rapide sur mobile, critère de classement à part entière</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Méthode ============ -->
+    <section class="section method" aria-labelledby="method-title">
+      <div class="container">
+        <header class="section__head">
+          <p class="label reveal"><span class="label__num">04</span>Méthode</p>
+          <h2 class="section__title reveal" id="method-title">Quatre étapes, aucune surprise.</h2>
+        </header>
+        <ol class="orbit-steps">
+          <li class="reveal" style="--d:0">
+            <span class="orbit-steps__dot" aria-hidden="true"></span>
+            <p class="orbit-steps__when">Jour 1</p>
+            <h3>Appel découverte</h3>
+            <p>30 minutes en visio pour comprendre votre activité, vos clients et ce qui vous fait perdre du temps. Gratuit.</p>
+          </li>
+          <li class="reveal" style="--d:1">
+            <span class="orbit-steps__dot" aria-hidden="true"></span>
+            <p class="orbit-steps__when">Ensuite</p>
+            <h3>Audit et devis</h3>
+            <p>Un état des lieux de votre présence en ligne et une proposition détaillée, au prix fixe.</p>
+          </li>
+          <li class="reveal" style="--d:2">
+            <span class="orbit-steps__dot" aria-hidden="true"></span>
+            <p class="orbit-steps__when">Chaque semaine</p>
+            <h3>Conception</h3>
+            <p>Vous voyez le projet avancer en ligne et validez chaque étape. Pas d'effet tunnel.</p>
+          </li>
+          <li class="reveal" style="--d:3">
+            <span class="orbit-steps__dot" aria-hidden="true"></span>
+            <p class="orbit-steps__when">Après</p>
+            <h3>Mise en ligne et suivi</h3>
+            <p>Maintenance, mesures de visibilité et ajustements. Vous restez propriétaire de tout.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ Équipe ============ -->
+    <section class="section team" id="equipe" aria-labelledby="team-title">
+      <div class="container team__layout">
+        <header class="team__head">
+          <p class="label reveal"><span class="label__num">05</span>Équipe</p>
+          <h2 class="section__title reveal" id="team-title">Deux personnes. C'est un avantage.</h2>
+          <p class="team__text reveal">Pas de commercial, pas de chef de projet intermédiaire, pas de sous-traitance cachée. Ceux qui vous écoutent au premier appel sont ceux qui construisent, mettent en ligne et répondent ensuite.</p>
+        </header>
+        <div class="team__people">
+          <article class="person reveal" style="--d:0">
+            <div class="person__orb" aria-hidden="true"><span>J</span></div>
+            <h3 class="person__name">Joffray</h3>
+            <p class="person__role">Cofondateur</p>
+          </article>
+          <article class="person reveal" style="--d:1">
+            <div class="person__orb person__orb--alt" aria-hidden="true"><span>S</span></div>
+            <h3 class="person__name">Samuel</h3>
+            <p class="person__role">Cofondateur</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container faq__layout">
+        <header>
+          <p class="label reveal"><span class="label__num">06</span>Questions</p>
+          <h2 class="section__title reveal" id="faq-title">Avant de nous écrire.</h2>
+        </header>
+        <div class="faq__list">
+          <details class="faq__item reveal">
+            <summary>Travaillez-vous uniquement à distance&nbsp;?</summary>
+            <div class="faq__answer"><p>Oui, avec des clients partout en France. Visio, partage d'écran et un espace de suivi en ligne : vous avez le même interlocuteur du premier appel à la mise en ligne.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Combien coûte un projet&nbsp;?</summary>
+            <div class="faq__answer"><p>Chaque projet reçoit un devis au prix fixe après l'appel découverte. Le périmètre est écrit noir sur blanc, sans dépassement en cours de route.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Les réalisations présentées sont-elles de vrais clients&nbsp;?</summary>
+            <div class="faq__answer"><p>Non. Ce sont des projets-concepts que nous avons conçus pour montrer notre travail sur des besoins réels et fréquents. Nous pouvons vous en faire une démonstration en direct.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary>J'ai déjà un site. Pouvez-vous l'améliorer&nbsp;?</summary>
+            <div class="faq__answer"><p>Oui. Nous commençons par un audit (vitesse, référencement, conversion) et vous disons franchement s'il vaut mieux améliorer l'existant ou repartir de zéro.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Qui s'occupe du site après la mise en ligne&nbsp;?</summary>
+            <div class="faq__answer"><p>Vous, si vous le souhaitez : nous vous formons à modifier vos contenus. Sinon, nous proposons un suivi mensuel qui couvre mises à jour, sauvegardes et visibilité.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Devis ============ -->
+    <section class="section quote" id="devis" aria-labelledby="quote-title">
+      <div class="quote__halo" aria-hidden="true"></div>
+      <div class="container quote__layout">
+        <header class="quote__head">
+          <p class="label reveal"><span class="label__num">07</span>Demande de devis</p>
+          <h2 class="section__title reveal" id="quote-title"><span class="nowrap">Parlez-nous</span> de votre projet.</h2>
+          <p class="quote__text reveal">Quelques lignes suffisent. Nous revenons vers vous personnellement pour fixer un appel découverte de 30 minutes.</p>
+          <ul class="quote__facts reveal">
+            <li>Appel découverte gratuit</li>
+            <li>Devis au prix fixe</li>
+            <li>Partout en France, à distance</li>
+          </ul>
+        </header>
+
+        <form class="form reveal" novalidate data-form>
+          <div class="form__row">
+            <div class="field">
+              <label for="f-name">Nom et prénom</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required>
+              <p class="field__error" id="f-name-err"></p>
+            </div>
+            <div class="field">
+              <label for="f-company">Entreprise <span class="field__opt">facultatif</span></label>
+              <input id="f-company" name="company" type="text" autocomplete="organization">
+            </div>
+          </div>
+          <div class="form__row">
+            <div class="field">
+              <label for="f-email">Email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required>
+              <p class="field__error" id="f-email-err"></p>
+            </div>
+            <div class="field">
+              <label for="f-phone">Téléphone <span class="field__opt">facultatif</span></label>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+            </div>
+          </div>
+
+          <fieldset class="field field--group">
+            <legend>Votre besoin</legend>
+            <div class="pills" data-need-group>
+              <label class="pill"><input type="checkbox" name="need" value="Site web"><span>Site web</span></label>
+              <label class="pill"><input type="checkbox" name="need" value="Automatisation"><span>Automatisation</span></label>
+              <label class="pill"><input type="checkbox" name="need" value="Visibilité Google"><span>Visibilité Google</span></label>
+              <label class="pill"><input type="checkbox" name="need" value="Refonte"><span>Refonte d'un site</span></label>
+              <label class="pill"><input type="checkbox" name="need" value="Autre"><span>Autre</span></label>
+            </div>
+            <p class="field__error" id="f-need-err"></p>
+          </fieldset>
+
+          <fieldset class="field field--group">
+            <legend>Budget envisagé <span class="field__opt">facultatif</span></legend>
+            <div class="pills">
+              <label class="pill"><input type="radio" name="budget" value="Moins de 2 000 €"><span>Moins de 2 000 €</span></label>
+              <label class="pill"><input type="radio" name="budget" value="2 000 à 5 000 €"><span>2 000 à 5 000 €</span></label>
+              <label class="pill"><input type="radio" name="budget" value="5 000 à 10 000 €"><span>5 000 à 10 000 €</span></label>
+              <label class="pill"><input type="radio" name="budget" value="Plus de 10 000 €"><span>Plus de 10 000 €</span></label>
+              <label class="pill"><input type="radio" name="budget" value="Je ne sais pas"><span>Je ne sais pas encore</span></label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="f-msg">Votre projet en quelques lignes</label>
+            <textarea id="f-msg" name="message" rows="5" required placeholder="Activité, objectif, échéance, site actuel s'il existe…"></textarea>
+            <p class="field__error" id="f-msg-err"></p>
+          </div>
+
+          <div class="form__foot">
+            <p class="form__legal">Vos informations servent uniquement à répondre à votre demande. Elles ne sont ni revendues ni utilisées à des fins publicitaires.</p>
+            <button class="btn btn--primary btn--lg" type="submit" data-halo data-submit><span>Envoyer la demande</span><svg class="btn__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <p class="form__status" role="status" aria-live="polite" data-form-status></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__word">Aatlase</span>
+        <p>Sites web, automatisations et visibilité Google.<br>Partout en France, à distance.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Pied de page">
+        <a href="#realisations">Réalisations</a>
+        <a href="#workflows">Workflows</a>
+        <a href="#visibilite">Visibilité</a>
+        <a href="#devis">Devis</a>
+        <a href="#">Mentions légales</a>
+      </nav>
+      <p class="footer__coords">46.2276° N · 2.2137° E<br>© <span data-year>2026</span> Aatlase</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/planet.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
