@@ -57,7 +57,7 @@
       </nav>
 
       <div class="nav__actions">
-        <a class="btn btn--primary btn--sm" href="#devis" data-halo><span>Demander un devis</span></a>
+        <a class="btn btn--primary btn--sm" href="#devis" data-halo><span>Devis gratuit</span></a>
         <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-nav-toggle>
           <span class="sr-only">Ouvrir le menu</span>
           <span class="nav__toggle-bar"></span>
@@ -99,9 +99,14 @@
           Nous concevons des sites qui se chargent vite, des automatisations qui vous rendent des heures, et une présence Google qui fait sonner le téléphone. Deux ingénieurs, un interlocuteur direct, partout en France.
         </p>
         <div class="hero__ctas reveal" style="--d:3">
-          <a class="btn btn--primary" href="#devis" data-halo><span>Demander un devis</span><svg class="btn__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="btn btn--primary" href="#devis" data-halo><span>Demander un devis gratuit</span><svg class="btn__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
           <a class="btn btn--ghost" href="#realisations" data-halo><span>Voir les réalisations</span></a>
         </div>
+        <ul class="hero__proof reveal" style="--d:4">
+          <li>Devis gratuit, au prix fixe</li>
+          <li>Un seul interlocuteur, du premier appel au suivi</li>
+          <li>Partout en France</li>
+        </ul>
       </div>
 
       <p class="hero__hint" aria-hidden="true">Restez immobile, la planète reprend son orbite.</p>
@@ -144,6 +149,39 @@
             </a>
           </li>
         </ol>
+
+        <div class="audiences">
+          <h3 class="audiences__title reveal">Pour qui nous travaillons</h3>
+          <ul class="audiences__list">
+            <li class="aud reveal" style="--d:0">
+              <figure class="aud__photo">
+                <img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=800&h=600&q=70" alt="Électricien en tenue de chantier intervenant sur un tableau électrique" width="800" height="600" loading="lazy" decoding="async" data-fallback>
+              </figure>
+              <p class="aud__meta">Restaurants, boutiques, artisans</p>
+              <h4 class="aud__title">Commerces et artisans</h4>
+              <p class="aud__text">Apparaître sur Google Maps quand on cherche votre métier près de chez soi, recevoir plus d'appels et d'avis, sans y passer vos soirées.</p>
+              <a class="aud__link" href="#devis" data-prefill="Visibilité Google">Parlez-nous de votre activité<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </li>
+            <li class="aud reveal" style="--d:1">
+              <figure class="aud__photo">
+                <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&h=600&q=70" alt="Main qui signe un document posé sur un bureau" width="800" height="600" loading="lazy" decoding="async" data-fallback>
+              </figure>
+              <p class="aud__meta">Avocats, santé, consultants</p>
+              <h4 class="aud__title">Professions libérales</h4>
+              <p class="aud__text">Une image sobre et sérieuse, la prise de rendez-vous en ligne et une réputation que vous maîtrisez.</p>
+              <a class="aud__link" href="#devis" data-prefill="Site web">Parlez-nous de votre cabinet<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </li>
+            <li class="aud reveal" style="--d:2">
+              <figure class="aud__photo">
+                <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=800&h=600&q=70" alt="Deux collaborateurs travaillant sur ordinateur portable autour d'une table" width="800" height="600" loading="lazy" decoding="async" data-fallback>
+              </figure>
+              <p class="aud__meta">De 5 à 200 salariés</p>
+              <h4 class="aud__title">PME</h4>
+              <p class="aud__text">Un site crédible face à vos concurrents et des automatisations qui libèrent vos équipes des devis, relances et saisies.</p>
+              <a class="aud__link" href="#devis" data-prefill="Automatisation">Parlez-nous de votre entreprise<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </li>
+          </ul>
+        </div>
       </div>
     </section>
 
@@ -212,7 +250,8 @@
             </div>
           </div>
 
-          <div class="browser reveal">
+          <div class="work__stage reveal">
+          <div class="browser">
             <div class="browser__bar">
               <span class="browser__dots" aria-hidden="true"><i></i><i></i><i></i></span>
               <span class="browser__url" data-browser-url>demo.aatlase.fr/ferrand</span>
@@ -301,6 +340,43 @@
 
             </div>
           </div>
+
+          <!-- Version mobile de la démo (décorative : même contenu que le navigateur) -->
+          <div class="phone phone--work" aria-hidden="true">
+            <div class="phone__screen">
+              <div class="m m--ferrand" data-mpanel="ferrand">
+                <div class="m__bar"><span class="mf__logo">Maison Ferrand</span><span class="m__burger"></span></div>
+                <div class="mf__photo"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=420&h=300&q=70" alt="" loading="lazy" decoding="async" data-fallback></div>
+                <p class="mf__title">Le pain du quartier, cuit deux fois par jour.</p>
+                <p class="mf__open"><i></i>Ouvert · ferme à 19 h 30</p>
+                <span class="m__cta mf__cta">Réserver pour 17 h</span>
+                <p class="mf__rating">4,9 ★ · avis Google (démo)</p>
+              </div>
+              <div class="m m--lemoine" data-mpanel="lemoine" hidden>
+                <div class="m__bar"><span class="ml__logo">LEMOINE <em>Avocats</em></span><span class="m__burger"></span></div>
+                <p class="ml__title">Un conseil clair, avant que le litige ne commence.</p>
+                <p class="ml__label">Prendre rendez-vous</p>
+                <div class="ml__days"><span>Lun<b>14</b></span><span class="is-on">Mar<b>15</b></span><span>Mer<b>16</b></span></div>
+                <div class="ml__slots"><span>09:00</span><span class="is-on">10:30</span><span>14:00</span><span>17:00</span></div>
+                <span class="m__cta ml__cta">Confirmer · 10:30</span>
+              </div>
+              <div class="m m--norvia" data-mpanel="norvia" hidden>
+                <div class="m__bar"><span class="mn__logo">NORVIA</span><span class="m__burger"></span></div>
+                <p class="mn__title">Votre devis en deux minutes.</p>
+                <div class="mn__steps"><span class="is-done"></span><span class="is-on"></span><span></span></div>
+                <p class="mn__q">Combien de palettes à stocker&nbsp;?</p>
+                <p class="mn__val"><b>42</b> palettes · 3 mois</p>
+                <div class="mn__range"><i></i></div>
+                <span class="m__cta mn__cta">Continuer</span>
+              </div>
+            </div>
+          </div>
+          </div>
+        </div>
+
+        <div class="cta-line reveal">
+          <p class="cta-line__text">Un site aussi soigné pour votre activité&nbsp;? Nous vous montrons ces démos en direct pendant l'appel découverte.</p>
+          <a class="btn btn--primary" href="#devis" data-halo data-prefill="Site web"><span>Demander un devis gratuit</span><svg class="btn__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
       </div>
     </section>
@@ -334,6 +410,11 @@
             <p class="flow__result"><span class="flow__result-label">Résultat</span><span data-flow-result></span></p>
             <p class="flow__tools" data-flow-tools></p>
           </div>
+        </div>
+
+        <div class="cta-line cta-line--inv reveal">
+          <p class="cta-line__text">Quelle tâche vous coûte le plus de temps chaque semaine&nbsp;? Décrivez-la, nous chiffrons son automatisation.</p>
+          <a class="btn btn--moon" href="#devis" data-halo data-prefill="Automatisation"><span>Demander un devis gratuit</span><svg class="btn__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
       </div>
     </section>
@@ -424,7 +505,36 @@
         </div>
 
         <div class="levers">
-          <h3 class="levers__title reveal">Les leviers que nous actionnons</h3>
+          <div class="levers__aside">
+            <h3 class="levers__title reveal">Les leviers que nous actionnons</h3>
+
+            <figure class="gbp reveal" role="img" aria-label="Illustration : fiche Google d'une entreprise fictive, notée 4,8 sur 5 avec 126 avis, boutons Appeler, Itinéraire et Site web, et de nouveaux avis cinq étoiles qui arrivent.">
+              <div class="phone phone--gbp">
+                <div class="phone__screen">
+                  <div class="gbp__map" aria-hidden="true">
+                    <span class="gbp__pin"></span>
+                  </div>
+                  <div class="gbp__sheet">
+                    <span class="gbp__grab"></span>
+                    <p class="gbp__name">Votre entreprise</p>
+                    <p class="gbp__rating"><b>4,8</b><span class="gbp__stars">★★★★★</span><span class="gbp__count">(126)</span></p>
+                    <p class="gbp__meta">Plombier · 0,6 km · <span class="gbp__open">Ouvert</span></p>
+                    <div class="gbp__actions">
+                      <span class="is-main">Appeler</span><span>Itinéraire</span><span>Site web</span>
+                    </div>
+                    <div class="gbp__photos"><i></i><i></i><i></i></div>
+                    <p class="gbp__review"><span class="gbp__stars">★★★★★</span>« Intervenu le jour même, travail propre. »</p>
+                  </div>
+                </div>
+              </div>
+              <div class="gbp__toasts" aria-hidden="true">
+                <p class="toast"><span class="toast__stars">★★★★★</span><span>Nouvel avis · « Très réactif. »</span></p>
+                <p class="toast"><span class="toast__icon">☎</span><span>Appel depuis Google Maps</span></p>
+                <p class="toast"><span class="toast__stars">★★★★★</span><span>Nouvel avis · « Je recommande. »</span></p>
+              </div>
+              <figcaption class="gbp__caption">Illustration · fiche et avis fictifs</figcaption>
+            </figure>
+          </div>
           <ol class="levers__list">
             <li class="reveal"><span>01</span>Fiche Google Business complète, vérifiée et suivie chaque mois</li>
             <li class="reveal"><span>02</span>Catégories, services et zone d'intervention précisément renseignés</li>
@@ -435,6 +545,11 @@
             <li class="reveal"><span>07</span>Données structurées pour que Google comprenne votre activité</li>
             <li class="reveal"><span>08</span>Un site rapide sur mobile, critère de classement à part entière</li>
           </ol>
+        </div>
+
+        <div class="cta-line reveal">
+          <p class="cta-line__text">Où apparaissez-vous aujourd'hui quand on cherche votre métier&nbsp;? L'audit de votre présence en ligne fait partie du devis.</p>
+          <a class="btn btn--primary" href="#devis" data-halo data-prefill="Visibilité Google"><span>Demander un devis gratuit</span><svg class="btn__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
       </div>
     </section>
@@ -472,6 +587,11 @@
             <p>Maintenance, mesures de visibilité et ajustements. Vous restez propriétaire de tout.</p>
           </li>
         </ol>
+
+        <div class="cta-line reveal">
+          <p class="cta-line__text">La première étape dure 30 minutes et ne vous engage à rien.</p>
+          <a class="btn btn--primary" href="#devis" data-halo><span>Commencer par l'appel découverte</span><svg class="btn__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
       </div>
     </section>
 
@@ -482,6 +602,7 @@
           <p class="label reveal"><span class="label__num">05</span>Équipe</p>
           <h2 class="section__title reveal" id="team-title">Deux personnes. C'est un avantage.</h2>
           <p class="team__text reveal">Pas de commercial, pas de chef de projet intermédiaire, pas de sous-traitance cachée. Ceux qui vous écoutent au premier appel sont ceux qui construisent, mettent en ligne et répondent ensuite.</p>
+          <p class="reveal"><a class="btn btn--ghost" href="#devis" data-halo><span>Écrire à Joffray et Samuel</span><svg class="btn__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
         </header>
         <div class="team__people">
           <article class="person reveal" style="--d:0">
@@ -515,6 +636,10 @@
             <div class="faq__answer"><p>Chaque projet reçoit un devis au prix fixe après l'appel découverte. Le périmètre est écrit noir sur blanc, sans dépassement en cours de route.</p></div>
           </details>
           <details class="faq__item reveal">
+            <summary>Que se passe-t-il après ma demande&nbsp;?</summary>
+            <div class="faq__answer"><p>L'un de nous deux vous répond personnellement pour fixer un appel découverte de 30 minutes. Vous recevez ensuite un devis gratuit, au prix fixe. Vous êtes libre de ne pas y donner suite.</p></div>
+          </details>
+          <details class="faq__item reveal">
             <summary>Les réalisations présentées sont-elles de vrais clients&nbsp;?</summary>
             <div class="faq__answer"><p>Non. Ce sont des projets-concepts que nous avons conçus pour montrer notre travail sur des besoins réels et fréquents. Nous pouvons vous en faire une démonstration en direct.</p></div>
           </details>
@@ -537,10 +662,11 @@
         <header class="quote__head">
           <p class="label reveal"><span class="label__num">07</span>Demande de devis</p>
           <h2 class="section__title reveal" id="quote-title"><span class="nowrap">Parlez-nous</span> de votre projet.</h2>
-          <p class="quote__text reveal">Quelques lignes suffisent. Nous revenons vers vous personnellement pour fixer un appel découverte de 30 minutes.</p>
+          <p class="quote__text reveal">Votre nom, votre email et votre besoin suffisent. Moins d'une minute. Nous revenons vers vous personnellement pour fixer un appel découverte de 30 minutes.</p>
           <ul class="quote__facts reveal">
             <li>Appel découverte gratuit</li>
-            <li>Devis au prix fixe</li>
+            <li>Devis gratuit, au prix fixe</li>
+            <li>Sans engagement</li>
             <li>Partout en France, à distance</li>
           </ul>
         </header>
@@ -553,19 +679,9 @@
               <p class="field__error" id="f-name-err"></p>
             </div>
             <div class="field">
-              <label for="f-company">Entreprise <span class="field__opt">facultatif</span></label>
-              <input id="f-company" name="company" type="text" autocomplete="organization">
-            </div>
-          </div>
-          <div class="form__row">
-            <div class="field">
               <label for="f-email">Email</label>
               <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required>
               <p class="field__error" id="f-email-err"></p>
-            </div>
-            <div class="field">
-              <label for="f-phone">Téléphone <span class="field__opt">facultatif</span></label>
-              <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
             </div>
           </div>
 
@@ -581,26 +697,40 @@
             <p class="field__error" id="f-need-err"></p>
           </fieldset>
 
-          <fieldset class="field field--group">
-            <legend>Budget envisagé <span class="field__opt">facultatif</span></legend>
-            <div class="pills">
-              <label class="pill"><input type="radio" name="budget" value="Moins de 2 000 €"><span>Moins de 2 000 €</span></label>
-              <label class="pill"><input type="radio" name="budget" value="2 000 à 5 000 €"><span>2 000 à 5 000 €</span></label>
-              <label class="pill"><input type="radio" name="budget" value="5 000 à 10 000 €"><span>5 000 à 10 000 €</span></label>
-              <label class="pill"><input type="radio" name="budget" value="Plus de 10 000 €"><span>Plus de 10 000 €</span></label>
-              <label class="pill"><input type="radio" name="budget" value="Je ne sais pas"><span>Je ne sais pas encore</span></label>
-            </div>
-          </fieldset>
-
           <div class="field">
-            <label for="f-msg">Votre projet en quelques lignes</label>
-            <textarea id="f-msg" name="message" rows="5" required placeholder="Activité, objectif, échéance, site actuel s'il existe…"></textarea>
-            <p class="field__error" id="f-msg-err"></p>
+            <label for="f-msg">Votre projet en quelques lignes <span class="field__opt">facultatif</span></label>
+            <textarea id="f-msg" name="message" rows="3" placeholder="Activité, objectif, échéance, site actuel s'il existe…"></textarea>
           </div>
+
+          <details class="form__more">
+            <summary>Ajouter des précisions (facultatif)</summary>
+            <div class="form__more-body">
+              <div class="form__row">
+                <div class="field">
+                  <label for="f-company">Entreprise</label>
+                  <input id="f-company" name="company" type="text" autocomplete="organization">
+                </div>
+                <div class="field">
+                  <label for="f-phone">Téléphone</label>
+                  <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+                </div>
+              </div>
+              <fieldset class="field field--group">
+                <legend>Budget envisagé</legend>
+                <div class="pills">
+                  <label class="pill"><input type="radio" name="budget" value="Moins de 2 000 €"><span>Moins de 2 000 €</span></label>
+                  <label class="pill"><input type="radio" name="budget" value="2 000 à 5 000 €"><span>2 000 à 5 000 €</span></label>
+                  <label class="pill"><input type="radio" name="budget" value="5 000 à 10 000 €"><span>5 000 à 10 000 €</span></label>
+                  <label class="pill"><input type="radio" name="budget" value="Plus de 10 000 €"><span>Plus de 10 000 €</span></label>
+                  <label class="pill"><input type="radio" name="budget" value="Je ne sais pas"><span>Je ne sais pas encore</span></label>
+                </div>
+              </fieldset>
+            </div>
+          </details>
 
           <div class="form__foot">
             <p class="form__legal">Vos informations servent uniquement à répondre à votre demande. Elles ne sont ni revendues ni utilisées à des fins publicitaires.</p>
-            <button class="btn btn--primary btn--lg" type="submit" data-halo data-submit><span>Envoyer la demande</span><svg class="btn__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <button class="btn btn--primary btn--lg" type="submit" data-halo data-submit><span>Demander mon devis gratuit</span><svg class="btn__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
           </div>
           <p class="form__status" role="status" aria-live="polite" data-form-status></p>
         </form>
@@ -625,6 +755,11 @@
       <p class="footer__coords">46.2276° N · 2.2137° E<br>© <span data-year>2026</span> Aatlase</p>
     </div>
   </footer>
+
+  <!-- Barre d'action mobile -->
+  <div class="mcta" data-mcta>
+    <a class="btn btn--primary" href="#devis"><span>Demander un devis gratuit</span><svg class="btn__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </div>
 
   <script src="assets/js/planet.js" defer></script>
   <script src="assets/js/main.js" defer></script>

@@ -191,6 +191,7 @@
       var key = tab.getAttribute('data-tab');
       $$('[data-panel]').forEach(function (p) { p.hidden = p.getAttribute('data-panel') !== key; });
       $$('[data-note]').forEach(function (n) { n.hidden = n.getAttribute('data-note') !== key; });
+      $$('[data-mpanel]').forEach(function (m) { m.hidden = m.getAttribute('data-mpanel') !== key; });
       urlEl.textContent = 'demo.aatlase.fr/' + key;
     });
   }
@@ -471,7 +472,7 @@
 
     function validate() {
       var ok = true, firstBad = null;
-      var name = form.elements.name, email = form.elements.email, msg = form.elements.message;
+      var name = form.elements.name, email = form.elements.email;
 
       if (!setError(name, 'f-name-err', name.value.trim().length < 2 ? 'Indiquez votre nom pour que nous puissions vous répondre.' : '')) { ok = false; firstBad = firstBad || name; }
 
@@ -491,8 +492,6 @@
         needGroup.removeAttribute('aria-describedby');
         needErr.textContent = '';
       }
-
-      if (!setError(msg, 'f-msg-err', msg.value.trim().length < 10 ? 'Décrivez votre projet en une ou deux phrases.' : '')) { ok = false; firstBad = firstBad || msg; }
 
       if (firstBad) firstBad.focus();
       return ok;
@@ -546,8 +545,39 @@
         statusEl.textContent = 'L’envoi a échoué. Vérifiez votre connexion puis réessayez : votre message est conservé.';
       }).then(function () {
         submit.removeAttribute('aria-busy');
-        submit.querySelector('span').textContent = 'Envoyer la demande';
+        submit.querySelector('span').textContent = 'Demander mon devis gratuit';
       });
+    });
+
+    /* Les CTA de section pré-cochent le besoin correspondant */
+    $$('[data-prefill]').forEach(function (link) {
+      link.addEventListener('click', function () {
+        var val = link.getAttribute('data-prefill');
+        $$('input[name="need"]', form).forEach(function (i) {
+          if (i.value === val) i.checked = true;
+        });
+        needGroup.removeAttribute('aria-invalid');
+        needGroup.removeAttribute('aria-describedby');
+        document.getElementById('f-need-err').textContent = '';
+      });
+    });
+  }
+
+  /* ---------- Barre d'action mobile ----------
+     Visible après le hero, masquée quand le formulaire ou le pied de page est à l'écran. */
+  var mcta = $('[data-mcta]');
+  var heroEl = $('[data-hero]');
+  if (mcta && heroEl && 'IntersectionObserver' in window) {
+    var seen = { hero: true, quote: false, footer: false };
+    function paintMcta() { mcta.classList.toggle('is-shown', !seen.hero && !seen.quote && !seen.footer); }
+    var mObs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { seen[en.target.getAttribute('data-mcta-key')] = en.isIntersecting; });
+      paintMcta();
+    }, { threshold: 0 });
+    [[heroEl, 'hero'], [$('#devis'), 'quote'], [$('.footer'), 'footer']].forEach(function (p) {
+      if (!p[0]) return;
+      p[0].setAttribute('data-mcta-key', p[1]);
+      mObs.observe(p[0]);
     });
   }
 })();

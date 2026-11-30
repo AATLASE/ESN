@@ -38,7 +38,8 @@ Ton de voix : clair, calme, assuré. Phrases courtes, vocabulaire concret, zéro
 ## Anti-references
 
 - **SaaS sombre néon** : fond noir, dégradés violet/bleu, lueurs cyan, esthétique crypto ou « AI startup ».
-- **Template d'agence web** : grilles de cartes icône + titre + texte, sections « Nos services / Pourquoi nous / Nos valeurs », photos de stock (poignées de main, open space), compteurs « +150 clients satisfaits ».
+- **Template d'agence web** : grilles de cartes icône + titre + texte, sections « Nos services / Pourquoi nous / Nos valeurs », photos de stock génériques (poignées de main, open space, high five), compteurs « +150 clients satisfaits ».
+  - Exception assumée : des **photos métier sobres** (artisan au travail, signature au cabinet, poste de travail), désaturées pour rester dans la palette lunaire, servent à ce que chaque public se reconnaisse. Elles illustrent un métier, jamais un client.
 - Chiffres ou témoignages inventés présentés comme réels.
 - Effets décoratifs qui ralentissent la page ou fatiguent l'œil : chaque animation doit rester sobre et servir l'impression de maîtrise.
 
